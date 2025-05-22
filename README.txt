@@ -1,7 +1,3 @@
-WARNING: This game contains surreal and generally weird content that may traumatize people who are sensitive to such content. So don't play this thing if you're one of 'em. This game is actually intended to be humorous and absurd, but it might not be that to these people.
-
-ANOTHER WARNING: This is not a serious game or anything like that, so don't be too serious about it. Whenever you see something being described as epic or awesome in this description, do NOT believe that it's all so good (there are some exceptions though...)
-
 Created by Gusvenga.
 (NOTE: The whole Supra Mayro thing was originally started by "reallyhandsomepeople", and this game is just a fan-made thing)
 
